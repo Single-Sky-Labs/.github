@@ -28,6 +28,14 @@ This turns on two hooks:
 - Start the PR title with the Jira key: `SCRUM-24 Add repo rules`.
 - The Jira key in the branch and PR title puts the work in the Jira Development panel.
 
+## How we work: spec first
+
+1. **Acceptance criteria.** Start from the Jira ticket. If its acceptance criteria are unclear, fix the ticket first.
+2. **Design note (red zones only).** Before writing red-zone code, put a short design note in the PR description: what changes, why, and how it could go wrong.
+3. **Tests.** Write or update the tests for the new behaviour.
+4. **Code.** Make the tests pass, and run the local checks from the repo README.
+5. **Review.** Open the PR and get it reviewed (rules below).
+
 ## Review rules
 
 | Change | Review needed | Who merges |
@@ -38,6 +46,9 @@ This turns on two hooks:
 
 - No direct pushes to `main`. No force-pushes to `main`.
 - Keep PRs small: under ~400 changed lines where possible. Small PRs keep review fast.
+- Every PR links its Jira ticket and says which acceptance criteria it meets.
+- New behaviour needs tests in the same PR.
+- Each repo has a `CLAUDE.md` with its commands, layout, conventions and hard rules. When a convention changes, update `CLAUDE.md` **in the same PR**.
 
 ### Red zones
 

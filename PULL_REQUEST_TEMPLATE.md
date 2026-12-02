@@ -2,6 +2,7 @@
 
 ## Jira
 SCRUM-
+<!-- Which acceptance criteria does this PR meet? -->
 
 ## What and why
 <!-- What changes, and why it is needed. Link the ADR if one applies. -->
@@ -17,4 +18,6 @@ SCRUM-
   - provider credentials and secrets handling
   - repo rules (`.github/`, `CODEOWNERS`, `.githooks/`, `.gitleaks.toml`)
 - [ ] **Trivial:** docs, typos or comments only, no red zone. Self-merge allowed; review after merge.
+- [ ] New behaviour has tests in this PR (or: no behaviour change)
+- [ ] If a convention changed, `CLAUDE.md` is updated in this PR
 - [ ] No secrets, `.env` files or keys are in this diff
