@@ -38,7 +38,6 @@ This turns on two hooks:
 
 - No direct pushes to `main`. No force-pushes to `main`.
 - Keep PRs small: under ~400 changed lines where possible. Small PRs keep review fast.
-- AI-assisted code gets the same review as handwritten code. Tick the box in the template so the reviewer knows.
 
 ### Red zones
 
